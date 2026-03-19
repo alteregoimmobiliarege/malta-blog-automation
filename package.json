@@ -1,0 +1,6 @@
+{
+  "name": "malta-blog-automation",
+  "version": "1.0.0",
+  "description": "Blog automation per investireamaltagenova.it",
+  "engines": { "node": "18.x" }
+}
